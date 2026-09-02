@@ -62,6 +62,18 @@ npm run dev
 http://localhost:5173
 ```
 
+## Vercel 部署
+
+将 `bookmarks-web` 导入为独立的 Vercel 项目。构建命令使用默认的 `npm run build`，输出目录为 `dist`。
+
+在 Vercel 的环境变量中设置：
+
+```bash
+VITE_API_URL=https://你的后端域名.vercel.app
+```
+
+这个变量会在构建时写入前端产物；修改后需要重新部署前端。后端 URL 需要与 `bookmarks` 项目的 `CORS_ORIGIN` 保持一致。
+
 ## 常见开发流程
 
 1. 启动后端服务
